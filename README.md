@@ -1,1 +1,5 @@
-# Pz3
+<img width="763" height="248" alt="image" src="https://github.com/user-attachments/assets/785622ae-41eb-4495-8b5d-c48f8ce594eb" />
+<img width="749" height="156" alt="image" src="https://github.com/user-attachments/assets/779e656c-78b2-404a-9a6e-82a7830d3cc8" />
+<img width="733" height="435" alt="image" src="https://github.com/user-attachments/assets/b60e2cbc-f171-45e1-9915-2a4a9570290d" />
+<img width="1544" height="816" alt="image" src="https://github.com/user-attachments/assets/dab1e55e-4985-4dda-837f-635989511b07" />
+Висновок. Під час виконання роботи я розробила програму мовою C++ для роботи з лінійним двозв’язним списком std::list та ітераторами, реалізувавши перебір і виведення елементів у прямому й зворотному порядку, додавання, видалення, зміну значень, вставку за умовою та обчислення середнього арифметичного. Особливу увагу я звернула на коректне оновлення ітераторів під час виклику erase() і insert(), що дозволило уникнути помилок при зміні структури списку та закріпити практичні навички роботи з контейнерами стандартної бібліотеки C++.
